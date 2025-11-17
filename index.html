@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Markis Limo LLC — Airport Transfers & Black Car Service</title>
+  <meta name="description" content="Markis Limo LLC provides reliable black car and SUV airport transfers to JFK, LaGuardia, Westchester, and Bradley. Book online or call 203-212-2207." />
+  <style>
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #e5e7eb; margin: 0; line-height: 1.6; }
+    header, footer { text-align: center; padding: 20px; background: #111827; }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: 90%; max-width: 900px; margin: auto; }
+    .hero { text-align: center; padding: 60px 20px; }
+    h1 { font-size: 2rem; margin-bottom: 10px; }
+    h2 { color: #a78bfa; }
+    .card { background: #1e293b; padding: 20px; border-radius: 10px; margin: 10px 0; }
+    .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    form { display: grid; gap: 10px; }
+    input, textarea, button { padding: 10px; border-radius: 8px; border: 1px solid #334155; font-size: 1rem; }
+    input, textarea { background: #0f172a; color: #e5e7eb; }
+    button { background: #38bdf8; color: #0f172a; font-weight: bold; cursor: pointer; }
+    button:hover { background: #a78bfa; color: white; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Markis Limo LLC</h1>
+    <p>Reliable Airport Transfers • Black Car & SUV Service</p>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Book Your Ride</h2>
+      <p>Serving JFK ($286), LaGuardia ($260), Westchester ($255), and Bradley ($220).</p>
+      <p>Call <a href="tel:2032122207">203‑212‑2207</a> or <a href="tel:4753424540">475‑342‑4540</a><br>
+      Email: <a href="mailto:markislimousine@gmail.com">markislimousine@gmail.com</a><br>
+      Payment accepted via <strong>Zelle</strong>.</p>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Airport Rates</h2>
+    <div class="grid">
+      <div class="card"><h3>JFK</h3><p>$286</p></div>
+      <div class="card"><h3>LaGuardia</h3><p>$260</p></div>
+      <div class="card"><h3>Westchester</h3><p>$255</p></div>
+      <div class="card"><h3>Bradley</h3><p>$220</p></div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Online Reservation</h2>
+    <form onsubmit="event.preventDefault(); alert('Thank you! We will confirm by email.');">
+      <input type="text" name="name" placeholder="Full name" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="tel" name="phone" placeholder="Phone" required />
+      <input type="text" name="pickup" placeholder="Pickup address" required />
+      <input type="text" name="dropoff" placeholder="Drop-off (Airport/Address)" required />
+      <textarea name="notes" rows="4" placeholder="Flight #, passengers, luggage, etc."></textarea>
+      <button type="submit">Send Reservation</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Markis Limo LLC • Airport Transfers • Car & SUV • Zelle Accepted</p>
+    <p>
+      <a href="#">Instagram</a> |
+      <a href="#">Facebook</a> |
+      <a href="#">Google</a>
+    </p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
